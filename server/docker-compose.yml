@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  database-service:
+    image: mongo:latest
+    container_name: video-platform-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - video-platform-persistence:/data/db
+    restart: unless-stopped
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  video-platform-persistence:
+    driver: local
