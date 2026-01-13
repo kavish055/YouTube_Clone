@@ -11,7 +11,8 @@ The application allows users to register, authenticate, create their own channel
 ## 🔗 Project Links
 
 - **GitHub Repository:**\
-  [https://github.com/kavish55/youtube-clone-mern]
+  [https://github.com/kavish055/YouTube_Clone]
+  
 
 > Note: The project can be fully executed and tested locally as well.
 
